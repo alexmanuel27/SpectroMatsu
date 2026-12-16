@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-16",
+  "tool": "KiCad 9.0.7",
+  "status": "CAD_PASS_LOCAL_TPS_FIX",
+  "reason": "Five DRC findings corrected; TPS61088 compensation, output bypass, SW feed and grounding improved locally.",
+  "copper_layers": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "erc_violations": 0,
+  "drc_violations": 0,
+  "unconnected_items": 0,
+  "schematic_parity_issues": 0,
+  "local_front_paths_mm": {
+    "U11.18_R19.1": 3.1,
+    "U5.5_C19.1": 2.06,
+    "U1.2_C22.1": 2.46,
+    "U1.19_C23.1": 4.91,
+    "U11.9_C24.1": 1.83,
+    "U11.14_C25.1": 1.18
+  },
+  "scope_verification": {
+    "changed_footprints": [
+      "U11",
+      "C18",
+      "C8",
+      "R19",
+      "C17",
+      "C25",
+      "R4",
+      "R7"
+    ],
+    "unchanged_footprints": 57,
+    "unchanged_positions": 58,
+    "track_changes": {
+      "segment": {
+        "removed": 50,
+        "added": 50,
+        "modified": 4,
+        "total": 470
+      },
+      "arc": {
+        "removed": 0,
+        "added": 0,
+        "modified": 0,
+        "total": 0
+      },
+      "via": {
+        "removed": 0,
+        "added": 12,
+        "modified": 0,
+        "total": 35
+      }
+    },
+    "schematic_unchanged": true,
+    "project_settings_unchanged": true,
+    "outline_unchanged": true,
+    "scope_checked": true,
+    "hardware_hash": "c6162530bf5b73d2849ad8fd49529ef77e091b6f534fe5927655695a0b72eb35"
+  },
+  "full_check_design_result": "FAIL: pre-existing U9.1-C26.1 path is 3.34098 mm versus the checker target of 3.0 mm; LT3045 routing and checker were intentionally preserved under the requested scope. All preceding CAD, critical netlist, socket, two-layer and other path checks passed.",
+  "sha256": {
+    "sensorboard_spectrometer_rev0.kicad_pcb": "c6162530bf5b73d2849ad8fd49529ef77e091b6f534fe5927655695a0b72eb35",
+    "sensorboard_spectrometer_rev0.kicad_sch": "5a35bb64217321f856c14a73942b2e07f1f5aa5dd166fcb24af260420b1e5a1a",
+    "sensorboard_spectrometer_rev0.kicad_pro": "0eeea159d3f88721c10251f1ff00638856e201ccdd53445d6a4d4001cb72d31a",
+    "sensorboard_spectrometer_rev0.csv": "c97ec7c0f9de145faddea48f8dda3197d2fcca209107b02ca23cf4015a0f4b22",
+    "SpectroMatsu.pretty/C12880MA_MillMax16_SMD.kicad_mod": "c59fcabc06576a8e1d885120ea4e4feb60a4d59bbc9a40ec0ec59b299650cb40"
+  },
+  "bench_validated": false,
+  "remaining_validation": [
+    "Review unchanged LT3045 input path against the 3 mm checker target if scope is expanded",
+    "Physical socket and module fit against a 1:1 print",
+    "Power startup, load transients, ripple and noise before inserting the C12880MA",
+    "Experimental ADS1115 spectral acquisition"
+  ],
+  "previous_completed_routing_validation": {
+    "date": "2026-12-16",
+    "tool": "KiCad 9.0.7",
+    "check": "python3 Hardware/BOARD/check_design.py",
+    "status": "PASS",
+    "copper_layers": [
+      "F.Cu",
+      "B.Cu"
+    ],
+    "erc_violations": 0,
+    "drc_violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity_issues": 0,
+    "sha256": {
+      "sensorboard_spectrometer_rev0.kicad_pcb": "643b2e6b4b955a6d5ef48665156047b7f267d6f6b06be684f3081e849102a590",
+      "sensorboard_spectrometer_rev0.kicad_sch": "5a35bb64217321f856c14a73942b2e07f1f5aa5dd166fcb24af260420b1e5a1a",
+      "sensorboard_spectrometer_rev0.kicad_pro": "0eeea159d3f88721c10251f1ff00638856e201ccdd53445d6a4d4001cb72d31a",
+      "sensorboard_spectrometer_rev0.csv": "c97ec7c0f9de145faddea48f8dda3197d2fcca209107b02ca23cf4015a0f4b22",
+      "SpectroMatsu.pretty/C12880MA_MillMax16_SMD.kicad_mod": "c59fcabc06576a8e1d885120ea4e4feb60a4d59bbc9a40ec0ec59b299650cb40"
+    },
+    "bench_validated": false,
+    "remaining_validation": [
+      "Physical socket and module fit against a 1:1 print",
+      "Power startup, load transients, ripple and noise before inserting the C12880MA",
+      "Experimental ADS1115 spectral acquisition"
+    ],
+    "local_front_paths_mm": {
+      "U11.18_R19.1": 2.95,
+      "U5.5_C19.1": 2.06,
+      "U1.2_C22.1": 2.46,
+      "U1.19_C23.1": 4.91,
+      "U11.9_C24.1": 1.55,
+      "U11.14_C25.1": 1.23,
+      "U9.1_C26.1": 2.84
+    }
+  }
+}
