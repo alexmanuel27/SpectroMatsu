@@ -12937,14 +12937,14 @@
 		(layer "Edge.Cuts")
 		(uuid "14bff4c6-ea8a-4b4c-9632-6b1ba98cf2ff")
 	)
-	(gr_text "SPECTROMATSU"
-		(at 118.85 81.35 0)
+	(gr_text "SpectroMatsu"
+		(at 115 81.2 0)
 		(layer "F.SilkS")
 		(uuid "e67861a8-54e5-4cbf-95ad-280ba6336679")
 		(effects
 			(font
-				(size 1.02 0.79)
-				(thickness 0.16)
+				(size 1.28 1.24)
+				(thickness 0.2)
 			)
 		)
 	)
@@ -13069,17 +13069,6 @@
 			)
 		)
 	)
-	(gr_text "A4"
-		(at 112.9 81.35 0)
-		(layer "F.SilkS")
-		(uuid "7516f220-f2ef-476d-a063-25401690c6df")
-		(effects
-			(font
-				(size 1.02 1)
-				(thickness 0.16)
-			)
-		)
-	)
 	(gr_text "+"
 		(at 127.46 108.25 0)
 		(layer "F.SilkS")
@@ -13088,17 +13077,6 @@
 			(font
 				(size 1.02 1)
 				(thickness 0.16)
-			)
-		)
-	)
-	(gr_text "ASTRA"
-		(at 107.95 81.35 0)
-		(layer "F.SilkS")
-		(uuid "2e683fb5-9c1d-4600-b59e-fe821de8bdde")
-		(effects
-			(font
-				(size 1.25 1.25)
-				(thickness 0.2)
 			)
 		)
 	)
@@ -13354,14 +13332,14 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "ASTRA   A4"
-		(at 115 80.94 0)
+	(gr_text "SpectroMatsu"
+		(at 102.45 97.35 90)
 		(layer "B.SilkS")
-		(uuid "abc3817b-7fc2-4bd7-9978-eb964b750e60")
+		(uuid "18424486-db97-43fa-ac43-765c40a21be2")
 		(effects
 			(font
-				(size 1.02 0.92)
-				(thickness 0.17)
+				(size 1.02 1.02)
+				(thickness 0.16)
 			)
 			(justify mirror)
 		)
@@ -13373,18 +13351,6 @@
 		(effects
 			(font
 				(size 1.02 1)
-				(thickness 0.16)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "SPECTROMATSU"
-		(at 102.45 97.35 90)
-		(layer "B.SilkS")
-		(uuid "18424486-db97-43fa-ac43-765c40a21be2")
-		(effects
-			(font
-				(size 1.02 1.02)
 				(thickness 0.16)
 			)
 			(justify mirror)
