@@ -1,0 +1,48 @@
+Astra A4  /  Calculated supply margins and passive network simulation
+For design review only. Values below are estimates, with no board measurements.
+
+DC at 50 mA total AV5 load, including the 2.5 mA nominal R22 load
+MT3608L FB 588 to 612 mV, divider 20k / 2k at 1%, 50 nA bias allowance.
+BOOST 6.351 to 6.857 V, before dynamic ripple and overshoot.
+Minimum LDO_IN 6.293 V including 0.9 mA ground current and 1.14 ohms.
+Margin above 5.125 V plus 0.225 V dropout is 0.943 V.
+U8 dissipation at high BOOST and 4.875 V out, ignoring series loss, is at most
+105.3 mW in this DC scenario.
+Component heating, copper loss, inrush and USB source limits require measurement.
+
+Initial tolerance estimates at nominal temperature, before bias and aging
+R 1%, C4 5%, C5/C6/C7/C16 10%. RC poles assume ideal parts and source.
+Video R1/C4           45.48 to  51.28 MHz
+ADC R18/C5+C6+C16     12.91 to  16.09 kHz
+Logic R21/C7         143.25 to 178.63 kHz
+The video RC pole alone does not establish ADC settling or amplifier bandwidth.
+Lamp at typical 100x gain, RSET corners 18.68 to 20.04 mA.
+Nominal 19.35 mA. Driver gain variation and LED headroom are excluded.
+
+Bench clock 206.897 kHz, period 4.833 us.
+Timer source must stay above 46.4 MHz for the 200 kHz lower limit.
+SPI example, 62.5 ns half-cycle minus 8.5 ns U3, 20 ns U2, 6.4 ns U4 and
+4.44 ns R19 edge allowance leaves 23.16 ns before MCU setup, skew,
+clock distortion and routing delays. Verify at D8/D9 with the actual board.
+R19 assumes 20 pF and a 10 to 90 percent edge. This is a timing estimate.
+
+BOOST to LDO_IN only, ideal upstream source with fixed AC load current.
+R20 + L2 DCR 0.99 or 1.14 ohms. L2 0.8 or 1.2 uH.
+Assumed C15 after bias 2.5, 6 or 11 uF, ESR 5 or 30 mohm, ESL 0.4 or 2 nH.
+48 combinations. Minimum ideal damping ratio 0.714.
+Gain in dB. The example uses 1 uH, 1.10 ohms, 6 uF, 10 mohm and 1 nH.
+Frequency       Example     Lowest    Highest
+    1.0 kHz       -0.01      -0.03      -0.00
+   10.0 kHz       -0.52      -2.00      -0.00
+   50.0 kHz       -6.58     -12.13      -0.44
+  100.0 kHz      -12.89     -19.12      -3.94
+  206.9 kHz      -22.07     -28.90     -12.09
+ 1200.0 kHz      -52.68     -63.87     -40.34
+
+ngspice cross-check of the example  /  filter.cir
+Analytic and simulated gains agree within 0.005 dB at 10, 100 and 1200 kHz.
+0 to 6.6 V in 1 ms unloaded, simulated peak L2 current 39.6 mA.
+5 to 51 mA sink in 1 us, minimum LDO_IN 6.5439 V.
+The ramp and sink are prescribed stimuli. Actual startup may be much faster.
+No model of the boost loop, light-load bursts, inductor saturation, regulator,
+D2, coupling, ADC or head. These results cannot predict dark-frame improvement.

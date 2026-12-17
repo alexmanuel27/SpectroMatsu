@@ -1,0 +1,24 @@
+Astra A4 passive filter. Simulated voltages and currents, no regulator or converter macromodels.
+* Prescribed BOOST ramp at C12. A 51 mA final sink includes the LP2985 ground current.
+* The supply is ideal at C12. C12, U7 control, U8 startup and D2 leakage are outside this model.
+Vrail boost 0 PWL(0 0 1m 6.6) AC 1
+L2 boost raw 1u
+Rdcr raw lf 0.1
+R20 lf ldo_in 1
+Lesl ldo_in esr 1n
+Resr esr cap 0.010
+C15 cap 0 6u
+Iload ldo_in 0 PWL(0 0 1m 0 1.01m 5m 1.20m 5m 1.201m 51m 1.5m 51m)
+.control
+ac dec 200 100 10meg
+let gain = db(v(ldo_in))
+meas ac at10k find gain at=10k
+meas ac at100k find gain at=100k
+meas ac at1200k find gain at=1.2meg
+tran 50n 1.5m
+meas tran peak_a max i(L2) from=0 to=1m
+meas tran rail_v min v(ldo_in) from=1.2m to=1.5m
+meas tran final_v find v(ldo_in) at=1.49m
+quit
+.endc
+.end

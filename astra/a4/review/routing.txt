@@ -1,0 +1,144 @@
+Astra A4  /  Routing and fabrication checks
+56 components, 186 physical pads including both J3 shell tabs.
+40 routed nets, 346 segments, 87 vias, 545.624 mm of tracks.
+No same-net centerline crossings, overlaps, hidden junctions or duplicate tracks.
+Front and rear projections checked together. Layer changes use a via or PTH.
+No track cycles, dangling ends, unused vias or redundant collinear splits.
+Planes are excluded from the cycle check. Local parallel returns are intentional.
+42 ground vias join In1 to In2, including 11 dedicated stitching vias.
+Each of the four zones has a single filled polygon. Minimum GND fill setting 0.36 mm.
+Minimum component annular ring 0.275 mm. Via annular ring 0.150 mm.
+Board text height at least 1.02 mm, stroke at least 0.16 mm.
+Nominal hole diameters in mm    A1 1.15    J1 0.80    J2 1.10
+Minimum nominal drill edge gaps in mm
+  PTH-PTH    1.390
+  via-PTH    0.626
+  via-via    0.511
+
+Net         Segments   Vias   Length mm
+AIN                3      0       3.700
+AV5               15      5      14.700
+BOOST             10      2      13.115
+BUF                6      0       5.230
+BYP                2      0       2.233
+CLK                9      1      23.428
+CLK5               2      0       4.697
+CLK_DRV            5      0       4.642
+CS5_N              8      2      21.734
+CS_N               8      1      14.959
+EOS                8      1      27.758
+EOS5              10      2      18.016
+FB                 2      0       3.547
+GND               50     55      55.578
+ISET               4      0       7.613
+LAMP               4      1       6.906
+LDO_IN            16      2      19.171
+LED_K              4      0       5.242
+LF                 2      0       1.774
+MISO               5      0      10.323
+POWER              7      0      10.001
+SCK               10      1      12.067
+SCK5              15      0      17.061
+SCK_DRV            2      0       2.770
+SCL               11      1      18.378
+SDA               15      0      22.632
+SDATA              3      0       2.952
+SDO5              11      0      11.386
+ST                10      1      17.870
+ST5                5      1      12.848
+ST_DRV             5      0       6.797
+SW                 4      0       4.608
+TRG                7      1      15.969
+TRG5              13      0      19.835
+V33               28      5      57.663
+VA_ADC             5      0       6.730
+VBUS               4      0       8.389
+VIDEO              2      0       3.702
+VLOGIC             3      0       3.844
+VSW               13      5      25.753
+
+Rear digital centerlines over In2 GND, sampled every 0.025 mm or less.
+Own via and header clearances excluded. BOOST sense, LDO_IN and V33 excluded.
+Nearest via joining both grounds, center to center. Local layout target 2.60 mm.
+Net        End          X mm      Y mm    Tie mm
+CLK        A1.2     107.2200  109.8300     2.527
+CLK        via      112.5500  102.8500     0.967
+CS5_N      via      117.4500  100.4000     1.055
+CS5_N      via      127.0000   86.5000     2.414
+CS_N       A1.4     107.2200  104.7500     2.238
+CS_N       via      114.0500  100.7000     1.286
+EOS        A1.1     107.2200  112.3700     1.420
+EOS        via      122.0000   98.4000     1.250
+EOS5       via      114.6750   89.2250     1.004
+EOS5       via      117.1500   95.1500     1.750
+LAMP       A1.8     122.4600   97.1300     1.701
+LAMP       via      127.5500   96.6000     1.163
+SCK        via      118.5000  100.4000     1.557
+SCK        A1.9     122.4600   99.6700     1.619
+SCL        via      104.4250   93.6000     1.326
+SCL        A1.6     107.2200   99.6700     1.674
+ST         A1.3     107.2200  107.2900     1.738
+ST         via      111.8500  100.0000     1.011
+ST5        via      107.0500   94.4250     1.705
+ST5        J1.8     107.3800   83.3900     1.561
+TRG        A1.7     107.2200   97.1300     2.027
+TRG        via      120.3500   96.4000     1.710
+
+Fitted-side orientations checked against catalog pad numbering.
+R, C and L may rotate by 180 degrees. A1 is fitted by hand.
+Ref    Part        Side     CPL degrees
+C1     C14663      Top         0
+C10    C15849      Top         0
+C11    C45783      Top         0
+C12    C45783      Top       180
+C13    C15850      Top       180
+C14    C15849      Top         0
+C15    C15850      Top         0
+C16    C15850      Top         0
+C17    C57112      Top        90
+C2     C14663      Top         0
+C3     C14663      Top        90
+C4     C14858      Top         0
+C5     C14663      Top         0
+C6     C15849      Top         0
+C7     C15849      Top         0
+C8     C14663      Top       180
+C9     C14663      Top         0
+D1     C8598       Top         0
+D2     C8598       Top       180
+J1     C72126      Bottom      0
+J2     C265281     Bottom    270
+J3     C160404     Top       270
+L1     C57269      Top       180
+L2     C88171      Top       180
+R1     C23140      Top         0
+R10    C25803      Top       180
+R11    C25803      Top         0
+R12    C23162      Top         0
+R13    C23162      Top         0
+R14    C25803      Top         0
+R15    C4184       Top       270
+R16    C22975      Top        90
+R17    C4260       Top         0
+R18    C22936      Top        90
+R19    C22775      Top       270
+R2     C23140      Top       180
+R20    C22936      Top         0
+R21    C22936      Top         0
+R22    C22975      Top         0
+R3     C23140      Top       180
+R4     C23140      Top         0
+R5     C25803      Top         0
+R6     C25803      Top         0
+R7     C25803      Top         0
+R8     C25803      Top         0
+R9     C25803      Top         0
+U1     C398358     Top        90
+U2     C2670133    Top       180
+U3     C155176     Top       270
+U4     C68245      Top       180
+U5     C99269      Top         0
+U6     C2149796    Top       180
+U7     C2932326    Top        90
+U8     C109382     Top         0
+U9     C236266     Top         0
